@@ -5,11 +5,8 @@
 
 ## English
 
-**Qiu Lin** 
-
+**Qiu Lin** — Electronic Information.
 
 ## 中文
 
-**邱林**
-
-
+**邱林** — 电子信息。
