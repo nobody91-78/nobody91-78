@@ -5,15 +5,11 @@
 
 ## English
 
-**Qiu Lin** — Electronics & embedded systems.
+**Qiu Lin** 
 
-- Embedded C · STM32 · ESP32
-- Learning by building small hardware projects.
 
 ## 中文
 
-**邱林** — 电子与嵌入式系统。
+**邱林**
 
-- 嵌入式 C · STM32 · ESP32
-- 在做小型硬件项目的过程中学习。
 
